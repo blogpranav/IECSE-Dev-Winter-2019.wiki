@@ -1,4 +1,4 @@
-After reading the code explanations and watching the youtube tuitorials, it's time to make your first app.
+After reading the code explanations and watching the youtube tutorials, it's time to make your first app.
 
 ***
 ## **Main Task**
@@ -12,7 +12,7 @@ Develop an app which displays information about events. You can take any number 
 Think about the UI yourself and try to keep it clean and simplistic.
 ***
 
-### Sample screenshot for your preference:
+### Sample screenshot for your reference:
 ![Sample App](https://user-images.githubusercontent.com/48218758/70333801-2b489b00-186a-11ea-851b-4943796f3757.jpg)
 
 
