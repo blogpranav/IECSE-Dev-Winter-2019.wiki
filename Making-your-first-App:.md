@@ -11,7 +11,7 @@ Develop an app which displays information about events. You can take any number 
 3) A logo related to the event.
 
 ### **Sample Screenshot for your preference:**
-![Sample App](https://drive.google.com/open?id=1yniLxv0TiM6uOBtag-a_rttzlUzn9NLQ)
+![Sample App](https://drive.google.com/open?id=1_ZWE9m5HYOaYw48DvzUGVCVC8hmSgv-t)
 
 Think about the UI yourself and try to keep it clean and simplistic.
 
